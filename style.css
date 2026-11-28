@@ -182,3 +182,10 @@ footer[id] {
   position: absolute;
   left: -9999px;
 }
+.announcement {
+  padding: var(--space-1) var(--space-2);
+  background: var(--color-accent);
+  color: #fff;
+  border-radius: 8px;
+  text-align: center;
+}
