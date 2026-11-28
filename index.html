@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Practice Site | Delhi</title>
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✂️</text></svg>">
@@ -28,16 +29,16 @@
   </section>
 
   <section id="services" class="cards">
-    <article class="card"><h2>Card one</h2><p>Short text here.</p></article>
-    <article class="card"><h2>Card two</h2><p>Short text here.</p></article>
-    <article class="card"><h2>Card three</h2><p>Short text here.</p></article>
+    <article class="card reveal"><h2>Card one</h2><p>Short text here.</p></article>
+    <article class="card reveal" style="--delay:0.1s"><h2>Card two</h2><p>Short text here.</p></article>
+    <article class="card reveal" style="--delay:0.2s"><h2>Card three</h2><p>Short text here.</p></article>
   </section>
   <section class="about">
   <div>
     <h2>About us</h2>
     <p>Write two lines about the business here. Keep it clear and specific.</p>
   </div>
-  <div class="about-box">
+  <div class="about-box reveal">
     <p><strong>Hours:</strong> <span id="hours">Mon–Sat, 10am–8pm</span></p>
     <p><strong>Area:</strong> <span id="area">Delhi</span></p>
   </div>
@@ -45,7 +46,7 @@
 </main>
 
 <footer class="site-footer" id="contact">
-  <form id="contact-form" class="form" action="https://formspree.io/f/xoedznyg" method="POST" novalidate>
+  <form id="contact-form" class="form reveal" action="https://formspree.io/f/xoedznyg" method="POST" novalidate>
     <div class="hp" aria-hidden="true">
   <label for="website">Leave this empty</label>
   <input id="website" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
