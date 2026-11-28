@@ -258,3 +258,23 @@ footer[id] {
   animation: fade-up 0.7s ease-out backwards;
   animation-delay: var(--delay, 0s);
 }
+.progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: var(--color-accent);
+  transform: scaleX(0);
+  transform-origin: left;
+  z-index: 10;
+}
+
+.hero-media {
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
