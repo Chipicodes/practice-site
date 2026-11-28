@@ -9,6 +9,7 @@
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✂️</text></svg>">
 </head>
 <body>
+  <p id="announcement" class="announcement" hidden></p>
   <header class="site-header">
   <strong class="logo">My Brand</strong>
   <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
@@ -37,8 +38,8 @@
     <p>Write two lines about the business here. Keep it clear and specific.</p>
   </div>
   <div class="about-box">
-    <p><strong>Hours:</strong> Mon–Sat, 10am–8pm</p>
-    <p><strong>Area:</strong> Delhi</p>
+    <p><strong>Hours:</strong> <span id="hours">Mon–Sat, 10am–8pm</span></p>
+    <p><strong>Area:</strong> <span id="area">Delhi</span></p>
   </div>
   </section>
 </main>
