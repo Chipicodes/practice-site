@@ -16,7 +16,7 @@ nav.querySelectorAll('a').forEach((link) => {
 const form = document.querySelector('#contact-form');
 const status = document.querySelector('#form-status');
 
-form.addEventListener('submit', (event) => {
+form.addEventListener('submit', async (event) => {
   event.preventDefault();
 
   if (!form.checkValidity()) {
@@ -25,5 +25,22 @@ form.addEventListener('submit', (event) => {
     return;
   }
 
-  status.textContent = 'Form check passed. Sending is not connected yet.';
+  status.textContent = 'Sending...';
+
+  try {
+    const response = await fetch(form.action, {
+      method: 'POST',
+      body: new FormData(form),
+      headers: { Accept: 'application/json' },
+    });
+
+    if (response.ok) {
+      form.reset();
+      status.textContent = 'Thank you! Your message has been sent.';
+    } else {
+      status.textContent = 'Sorry, sending failed. Please call or WhatsApp us instead.';
+    }
+  } catch (error) {
+    status.textContent = 'Network problem. Please check your internet and try again.';
+  }
 });
