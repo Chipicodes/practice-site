@@ -199,3 +199,32 @@ footer[id] {
     transform: translateY(-2px);
   }
 }
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero h1,
+.hero p,
+.hero .btn,
+.hero-img {
+  animation: fade-up 0.7s ease-out both;
+}
+
+.hero p {
+  animation-delay: 0.15s;
+}
+
+.hero .btn {
+  animation-delay: 0.3s;
+}
+
+.hero-img {
+  animation-delay: 0.45s;
+}
