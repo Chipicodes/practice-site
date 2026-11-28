@@ -1,0 +1,29 @@
+:root {
+  --color-bg: #faf7f2;
+  --color-text: #1f1f1f;
+  --color-accent: #c2410c;
+
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 2rem;
+
+  --font-body: system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: var(--space-3);
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  line-height: 1.6;
+}
+
+h1 {
+  color: var(--color-accent);
+  margin-top: 0;
+}
