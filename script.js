@@ -74,3 +74,47 @@ if ('IntersectionObserver' in window) {
 } else {
   revealItems.forEach((el) => el.classList.add('is-visible'));
 }
+if (window.gsap && window.ScrollTrigger) {
+  gsap.registerPlugin(ScrollTrigger);
+  const mm = gsap.matchMedia();
+
+  mm.add('(prefers-reduced-motion: no-preference)', () => {
+    let tick;
+    let lenis;
+
+    if (window.Lenis) {
+      lenis = new Lenis({ anchors: true });
+      lenis.on('scroll', ScrollTrigger.update);
+      tick = (time) => lenis.raf(time * 1000);
+      gsap.ticker.add(tick);
+      gsap.ticker.lagSmoothing(0);
+    }
+
+    gsap.to('.progress', {
+      scaleX: 1,
+      ease: 'none',
+      scrollTrigger: {
+        trigger: document.body,
+        start: 'top top',
+        end: 'bottom bottom',
+        scrub: true,
+      },
+    });
+
+    gsap.to('.hero-img', {
+      yPercent: -8,
+      ease: 'none',
+      scrollTrigger: {
+        trigger: '.hero',
+        start: 'top top',
+        end: 'bottom top',
+        scrub: true,
+      },
+    });
+
+    return () => {
+      if (tick) gsap.ticker.remove(tick);
+      if (lenis) lenis.destroy();
+    };
+  });
+}
