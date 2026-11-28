@@ -97,3 +97,20 @@ main,
     grid-template-columns: 2fr 1fr;
   }
 }
+.hero-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 420px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-top: var(--space-3);
+}
+
+.card {
+  transition: transform 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
