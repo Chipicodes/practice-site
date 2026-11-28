@@ -1,0 +1,15 @@
+content:
+  - name: site
+    label: Site details
+    type: file
+    path: content.json
+    fields:
+      - name: hours
+        label: Opening hours
+        type: string
+      - name: area
+        label: Area
+        type: string
+      - name: announcement
+        label: Announcement banner (leave empty to hide)
+        type: string
