@@ -157,3 +157,24 @@ section[id],
 footer[id] {
   scroll-margin-top: var(--space-3);
 }
+.form {
+  display: grid;
+  gap: var(--space-1);
+  max-width: 480px;
+  margin: 0 auto var(--space-3);
+  text-align: left;
+}
+
+.form input,
+.form textarea {
+  padding: var(--space-1);
+  font: inherit;
+  border: 1px solid #bbb;
+  border-radius: 8px;
+}
+
+.form input:focus,
+.form textarea:focus {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
