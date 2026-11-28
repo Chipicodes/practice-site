@@ -124,13 +124,6 @@ main,
   margin-top: var(--space-3);
 }
 
-.card {
-  transition: transform 0.25s ease;
-}
-
-.card:hover {
-  transform: translateY(-4px);
-}
 @media (min-width: 768px) {
   .nav {
     display: flex;
@@ -188,4 +181,21 @@ footer[id] {
   color: #fff;
   border-radius: 8px;
   text-align: center;
+}
+.btn,
+.card {
+  transition: transform 0.25s ease-out, box-shadow 0.25s ease-out;
+}
+
+.btn:active {
+  transform: scale(0.96);
+}
+
+@media (hover: hover) {
+  .card:hover {
+    transform: translateY(-4px);
+  }
+  .btn:hover {
+    transform: translateY(-2px);
+  }
 }
