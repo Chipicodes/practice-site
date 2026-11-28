@@ -228,3 +228,11 @@ footer[id] {
 .hero-img {
   animation-delay: 0.45s;
 }
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
