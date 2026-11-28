@@ -44,3 +44,15 @@ form.addEventListener('submit', async (event) => {
     status.textContent = 'Network problem. Please check your internet and try again.';
   }
 });
+fetch('content.json', { cache: 'no-cache' })
+  .then((res) => res.json())
+  .then((data) => {
+    if (data.hours) document.querySelector('#hours').textContent = data.hours;
+    if (data.area) document.querySelector('#area').textContent = data.area;
+    if (data.announcement) {
+      const box = document.querySelector('#announcement');
+      box.textContent = data.announcement;
+      box.hidden = false;
+    }
+  })
+  .catch(() => {});
