@@ -249,3 +249,12 @@ footer[id] {
     transition: none !important;
   }
 }
+.js .reveal {
+  opacity: 0;
+}
+
+.js .reveal.is-visible {
+  opacity: 1;
+  animation: fade-up 0.7s ease-out backwards;
+  animation-delay: var(--delay, 0s);
+}
